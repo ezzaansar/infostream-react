@@ -1,70 +1,64 @@
-# Getting Started with Create React App
+# InfoStream News App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+InfoStream is a React-based news aggregator web application that fetches and displays top headlines from various categories using the NewsAPI. It features infinite scrolling, category navigation, and a loading bar for improved user experience.
 
-## Available Scripts
+## Features
+- Browse news by categories: Business, Entertainment, General, Health, Science, Sports, Technology
+- Infinite scroll for seamless news loading
+- Responsive navigation bar
+- Loading bar indicator for API requests
+- Modern UI built with React
 
-In the project directory, you can run:
+## Getting Started
 
-### `npm start`
+### Prerequisites
+- Node.js and npm installed
+- NewsAPI key (get one from https://newsapi.org/)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Installation
+1. Clone the repository or download the source code.
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Create a `.env` file in the root directory and add your NewsAPI key:
+   ```env
+   REACT_APP_NEWS_API=your_api_key_here
+   ```
+4. Start the development server:
+   ```bash
+   npm start
+   ```
+   The app will run at [http://localhost:3000](http://localhost:3000).
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Project Structure
+```
+newsapp/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Nav.js
+│   │   ├── News.js
+│   │   ├── NewsItem.js
+│   │   └── spinner.js
+│   ├── App.js
+│   └── ...
+├── package.json
+└── README.md
+```
 
-### `npm test`
+## Scripts
+- `npm start` — Run the app in development mode
+- `npm test` — Launch the test runner
+- `npm run build` — Build the app for production
+- `npm run eject` — Eject configuration (advanced)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Dependencies
+- React
+- React Router DOM
+- React Infinite Scroll Component
+- React Top Loading Bar
+- NewsAPI
 
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## License
+This project is for educational/demo purposes.
