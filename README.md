@@ -1,4 +1,4 @@
-# InfoStream News App
+# InfoStream News Web App
 
 InfoStream is a React-based news aggregator web application that fetches and displays top headlines from various categories using the NewsAPI. It features infinite scrolling, category navigation, and a loading bar for improved user experience.
 
